@@ -2,7 +2,7 @@
 
 A front-end clone of the Amazon homepage built using pure HTML5 and CSS3, replicating the navigation bar, search bar, hero banner, product category grid, and footer.
 
-**Live Demo:** [View Amazon Clone](https://amazon-clone-html-css-vgdp.netlify.app/)
+**Live Demo:** [View E-Commerce UI](https://suraj-ecomerce-ui.netlify.app/)
 
 ## Features
 - **Navigation Bar:** Logo, delivery location, search bar with category dropdown, account & cart links
@@ -15,6 +15,9 @@ A front-end clone of the Amazon homepage built using pure HTML5 and CSS3, replic
 - **CSS3** (Flexbox)
 - **Font Awesome** (Icons)
 - **Hosted on:** Netlify
+
+## Disclaimer
+This is a static front-end UI project created strictly for educational and portfolio purposes. It is not affiliated with Amazon and does not collect any user data or handle real transactions.
 
 ## Author
 **Suraj Patil**
